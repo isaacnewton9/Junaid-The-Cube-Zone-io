@@ -1,8 +1,8 @@
 {
   "package_name": "com.aistudio.cubezone.qrxmzk",
   "version_code": 5,
-  "version_name": "1.4",
-  "release_tag": "v1.4",
+  "version_name": "1.04",
+  "release_tag": "v1.04",
   "apk_url": "https://github.com/isaacnewton9/Junaid-The-Cube-Zone-io/releases/download/v1.4/CubeZone.apk",
   "release_notes": "60-120 FPS high-refresh smoothness & render tuning, warmer level-based DJ music engine, animated clean loading screen, Dragon Warrior promoted to playable hero with fixed arms, kick/emote animations on all 3D heroes, smarter roaming monsters with self-heal and no friendly-fire, brighter faster bullets, and proportionally scaling tail minions.",
   "force_update": false,
